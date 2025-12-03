@@ -1,0 +1,60 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Attack Graph</title>
+        <script type="text/javascript" src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+        <style>
+            #mynetwork {
+                width: 100%;
+                height: 900px;
+                border: 1px solid #ccc;
+            }
+        </style>
+    </head>
+    <body>
+    <h3 style="font-family: Arial;">AWS Attack Graph</h3>
+    <div id="mynetwork"></div>
+
+    <script>
+        var data = {"directed": true, "multigraph": false, "graph": {}, "nodes": [{"type": "S3Bucket", "public": false, "id": "s3:fake-news-detector-models-ana"}, {"type": "IAMUser", "id": "iam:ana-cloud-user"}, {"type": "IAMPolicy", "id": "policy:AmazonEC2ContainerRegistryFullAccess"}, {"type": "IAMPolicy", "id": "policy:AdministratorAccess"}, {"type": "IAMPolicy", "id": "policy:AmazonECS_FullAccess"}, {"type": "IAMPolicy", "id": "policy:IAMUserChangePassword"}, {"type": "IAMPolicy", "id": "policy:AmazonS3FullAccess"}, {"type": "IAMUser", "id": "iam:cloud-audit-bot"}, {"type": "IAMPolicy", "id": "policy:AmazonEC2ReadOnlyAccess"}, {"type": "IAMPolicy", "id": "policy:AmazonRDSFullAccess"}, {"type": "IAMPolicy", "id": "policy:ReadOnlyAccess"}, {"type": "IAMPolicy", "id": "policy:IAMReadOnlyAccess"}, {"type": "IAMPolicy", "id": "policy:AmazonVPCReadOnlyAccess"}, {"type": "IAMPolicy", "id": "policy:AmazonRDSReadOnlyAccess"}, {"type": "IAMPolicy", "id": "policy:SecurityAudit"}, {"type": "IAMPolicy", "id": "policy:AmazonS3ReadOnlyAccess"}, {"type": "IAMPolicy", "id": "policy:AWSLambda_ReadOnlyAccess"}, {"type": "IAMPolicy", "id": "policy:AWSCloudTrail_ReadOnlyAccess"}, {"type": "NetworkACL", "id": "acl:acl-0850dbf301a4ce317"}], "links": [{"relation": "has_policy", "source": "iam:ana-cloud-user", "target": "policy:AmazonEC2ContainerRegistryFullAccess"}, {"relation": "has_policy", "source": "iam:ana-cloud-user", "target": "policy:AdministratorAccess"}, {"relation": "has_policy", "source": "iam:ana-cloud-user", "target": "policy:AmazonECS_FullAccess"}, {"relation": "has_policy", "source": "iam:ana-cloud-user", "target": "policy:IAMUserChangePassword"}, {"relation": "has_policy", "source": "iam:ana-cloud-user", "target": "policy:AmazonS3FullAccess"}, {"relation": "has_policy", "source": "iam:cloud-audit-bot", "target": "policy:AmazonEC2ReadOnlyAccess"}, {"relation": "has_policy", "source": "iam:cloud-audit-bot", "target": "policy:AmazonRDSFullAccess"}, {"relation": "has_policy", "source": "iam:cloud-audit-bot", "target": "policy:ReadOnlyAccess"}, {"relation": "has_policy", "source": "iam:cloud-audit-bot", "target": "policy:IAMReadOnlyAccess"}, {"relation": "has_policy", "source": "iam:cloud-audit-bot", "target": "policy:AmazonVPCReadOnlyAccess"}, {"relation": "has_policy", "source": "iam:cloud-audit-bot", "target": "policy:AmazonRDSReadOnlyAccess"}, {"relation": "has_policy", "source": "iam:cloud-audit-bot", "target": "policy:SecurityAudit"}, {"relation": "has_policy", "source": "iam:cloud-audit-bot", "target": "policy:AmazonS3ReadOnlyAccess"}, {"relation": "has_policy", "source": "iam:cloud-audit-bot", "target": "policy:AWSLambda_ReadOnlyAccess"}, {"relation": "has_policy", "source": "iam:cloud-audit-bot", "target": "policy:AWSCloudTrail_ReadOnlyAccess"}]};
+
+        var nodes = new vis.DataSet(
+            data.nodes.map(n => {
+                return { id: n.id, label: n.id, group: n.type };
+            })
+        );
+
+        var edges = new vis.DataSet(
+            data.links.map(l => {
+                return { from: l.source, to: l.target, arrows: 'to', label: l.relation };
+            })
+        );
+
+        var container = document.getElementById('mynetwork');
+        var networkData = { nodes: nodes, edges: edges };
+
+        var options = {
+            nodes: {
+                shape: 'dot',
+                size: 15,
+                font: {
+                    size: 14
+                }
+            },
+            edges: {
+                arrows: {
+                    to: { enabled: true }
+                },
+                smooth: false
+            },
+            physics: {
+                enabled: true
+            }
+        };
+
+        var network = new vis.Network(container, networkData, options);
+    </script>
+    </body>
+    </html>
+    

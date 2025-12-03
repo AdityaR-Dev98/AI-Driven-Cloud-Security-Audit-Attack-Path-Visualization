@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cloud Security Report</title>
+    <style>
+        body { font-family: Arial; margin: 30px; }
+        h1 { color: #333; }
+        .finding { border: 1px solid #ccc; padding: 10px; margin-bottom: 12px; border-radius: 6px; }
+    </style>
+</head>
+<body>
+    <h1>Cloud Security Audit Report</h1>
+
+    <h2>Compliance Summary</h2>
+    <ul>
+        
+        <li><b>CIS_1_1</b>: 2</li>
+        
+        <li><b>A5.20</b>: 1</li>
+        
+        <li><b>SC-7</b>: 1</li>
+        
+        <li><b>PCI_1_2_1</b>: 1</li>
+        
+    </ul>
+
+    <h2>Findings</h2>
+    
+    <div class="finding">
+        <b>ID:</b> FND-6f12f8f1<br>
+        <b>Service:</b> s3<br>
+        <b>Resource:</b> <br>
+        <b>Issue:</b> S3 bucket has no encryption enabled<br>
+        <b>Severity:</b> medium<br>
+        <b>ML Risk:</b> Critical (100.0)<br>
+        <b>Compliance:</b>
+        
+    </div>
+    
+    <div class="finding">
+        <b>ID:</b> FND-216ab15c<br>
+        <b>Service:</b> s3<br>
+        <b>Resource:</b> <br>
+        <b>Issue:</b> S3 bucket versioning disabled<br>
+        <b>Severity:</b> low<br>
+        <b>ML Risk:</b> Critical (100.0)<br>
+        <b>Compliance:</b>
+        
+    </div>
+    
+    <div class="finding">
+        <b>ID:</b> FND-ed226418<br>
+        <b>Service:</b> iam<br>
+        <b>Resource:</b> ana-cloud-user<br>
+        <b>Issue:</b> IAM user has AdministratorAccess<br>
+        <b>Severity:</b> high<br>
+        <b>ML Risk:</b> Critical (100.0)<br>
+        <b>Compliance:</b>
+        
+    </div>
+    
+    <div class="finding">
+        <b>ID:</b> FND-dfef9200<br>
+        <b>Service:</b> iam<br>
+        <b>Resource:</b> ana-cloud-user<br>
+        <b>Issue:</b> IAM user does not have MFA enabled<br>
+        <b>Severity:</b> medium<br>
+        <b>ML Risk:</b> Critical (100.0)<br>
+        <b>Compliance:</b>
+        
+            CIS_1_1,
+        
+    </div>
+    
+    <div class="finding">
+        <b>ID:</b> FND-b4d58c4a<br>
+        <b>Service:</b> iam<br>
+        <b>Resource:</b> cloud-audit-bot<br>
+        <b>Issue:</b> IAM user does not have MFA enabled<br>
+        <b>Severity:</b> medium<br>
+        <b>ML Risk:</b> Critical (100.0)<br>
+        <b>Compliance:</b>
+        
+            CIS_1_1,
+        
+    </div>
+    
+    <div class="finding">
+        <b>ID:</b> FND-68b4ded6<br>
+        <b>Service:</b> vpc<br>
+        <b>Resource:</b> acl-0850dbf301a4ce317<br>
+        <b>Issue:</b> Inbound ACL rule allows traffic from 0.0.0.0/0<br>
+        <b>Severity:</b> high<br>
+        <b>ML Risk:</b> Critical (100.0)<br>
+        <b>Compliance:</b>
+        
+            A5.20,
+        
+            SC-7,
+        
+            PCI_1_2_1,
+        
+    </div>
+    
+    <div class="finding">
+        <b>ID:</b> FND-d8435eaf<br>
+        <b>Service:</b> cloudtrail<br>
+        <b>Resource:</b> <br>
+        <b>Issue:</b> CloudTrail is disabled for the account.<br>
+        <b>Severity:</b> high<br>
+        <b>ML Risk:</b> Critical (100.0)<br>
+        <b>Compliance:</b>
+        
+    </div>
+    
+</body>
+</html>

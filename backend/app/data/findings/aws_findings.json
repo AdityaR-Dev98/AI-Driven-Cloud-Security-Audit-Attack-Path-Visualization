@@ -1,0 +1,121 @@
+[
+    {
+        "id": "FND-8ae9eed6",
+        "service": "s3",
+        "resource": "",
+        "issue": "S3 bucket has no encryption enabled",
+        "description": "S3 bucket has no encryption enabled",
+        "severity": "medium",
+        "severity_numeric": 1,
+        "ml_score": null,
+        "compliance": [],
+        "ml_risk_score": 100.0,
+        "ml_risk_level": "Critical"
+    },
+    {
+        "id": "FND-89fd5ace",
+        "service": "s3",
+        "resource": "",
+        "issue": "S3 bucket versioning disabled",
+        "description": "S3 bucket versioning disabled",
+        "severity": "low",
+        "severity_numeric": 1,
+        "ml_score": null,
+        "compliance": [],
+        "ml_risk_score": 100.0,
+        "ml_risk_level": "Critical"
+    },
+    {
+        "id": "FND-290df43c",
+        "service": "iam",
+        "resource": "ana-cloud-user",
+        "issue": "IAM user has AdministratorAccess",
+        "description": "IAM user has AdministratorAccess",
+        "severity": "high",
+        "severity_numeric": 1,
+        "ml_score": null,
+        "compliance": [],
+        "ml_risk_score": 100.0,
+        "ml_risk_level": "Critical"
+    },
+    {
+        "id": "FND-b1db47f6",
+        "service": "iam",
+        "resource": "ana-cloud-user",
+        "issue": "IAM user does not have MFA enabled",
+        "description": "IAM user does not have MFA enabled",
+        "severity": "medium",
+        "severity_numeric": 1,
+        "ml_score": null,
+        "compliance": [
+            {
+                "framework": "CIS_1_1",
+                "control": "1.1 Ensure MFA is enabled for all IAM users",
+                "keyword": "mfa"
+            }
+        ],
+        "ml_risk_score": 100.0,
+        "ml_risk_level": "Critical"
+    },
+    {
+        "id": "FND-b66309b6",
+        "service": "iam",
+        "resource": "cloud-audit-bot",
+        "issue": "IAM user does not have MFA enabled",
+        "description": "IAM user does not have MFA enabled",
+        "severity": "medium",
+        "severity_numeric": 1,
+        "ml_score": null,
+        "compliance": [
+            {
+                "framework": "CIS_1_1",
+                "control": "1.1 Ensure MFA is enabled for all IAM users",
+                "keyword": "mfa"
+            }
+        ],
+        "ml_risk_score": 100.0,
+        "ml_risk_level": "Critical"
+    },
+    {
+        "id": "FND-81789728",
+        "service": "vpc",
+        "resource": "acl-0850dbf301a4ce317",
+        "issue": "Inbound ACL rule allows traffic from 0.0.0.0/0",
+        "description": "Inbound ACL rule allows traffic from 0.0.0.0/0",
+        "severity": "high",
+        "severity_numeric": 1,
+        "ml_score": null,
+        "compliance": [
+            {
+                "framework": "A5.20",
+                "control": "Network Security",
+                "keyword": "0.0.0.0/0"
+            },
+            {
+                "framework": "SC-7",
+                "control": "Boundary Protection",
+                "keyword": "0.0.0.0/0"
+            },
+            {
+                "framework": "PCI_1_2_1",
+                "control": "Restrict inbound/outbound traffic",
+                "keyword": "0.0.0.0/0"
+            }
+        ],
+        "ml_risk_score": 100.0,
+        "ml_risk_level": "Critical"
+    },
+    {
+        "id": "FND-398e872a",
+        "service": "cloudtrail",
+        "resource": "",
+        "issue": "CloudTrail is disabled for the account.",
+        "description": "CloudTrail is disabled for the account.",
+        "severity": "high",
+        "severity_numeric": 1,
+        "ml_score": null,
+        "compliance": [],
+        "ml_risk_score": 100.0,
+        "ml_risk_level": "Critical"
+    }
+]

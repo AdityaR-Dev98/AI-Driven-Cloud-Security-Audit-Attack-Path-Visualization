@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cloud Security Report</title>
+    <style>
+        body { font-family: Arial; margin: 30px; }
+        h1 { color: #333; }
+        .finding { border: 1px solid #ccc; padding: 10px; margin-bottom: 12px; border-radius: 6px; }
+    </style>
+</head>
+<body>
+    <h1>Cloud Security Audit Report</h1>
+
+    <h2>Compliance Summary</h2>
+    <ul>
+        {% for fw, count in summary.items() %}
+        <li><b>{{ fw }}</b>: {{ count }}</li>
+        {% endfor %}
+    </ul>
+
+    <h2>Findings</h2>
+    {% for f in findings %}
+    <div class="finding">
+        <b>ID:</b> {{ f.id }}<br>
+        <b>Service:</b> {{ f.service }}<br>
+        <b>Resource:</b> {{ f.resource }}<br>
+        <b>Issue:</b> {{ f.issue }}<br>
+        <b>Severity:</b> {{ f.severity }}<br>
+        <b>ML Risk:</b> {{ f.ml_risk_level }} ({{ f.ml_risk_score }})<br>
+        <b>Compliance:</b>
+        {% for c in f.compliance %}
+            {{ c.framework }},
+        {% endfor %}
+    </div>
+    {% endfor %}
+</body>
+</html>

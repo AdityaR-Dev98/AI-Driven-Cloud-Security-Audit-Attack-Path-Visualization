@@ -1,0 +1,18 @@
+{
+  "CC6.1": {
+    "control": "Logical Access Controls",
+    "keywords": ["iam admin", "privilege escalation", "root access"]
+  },
+  "CC7.2": {
+    "control": "Change and Config Management",
+    "keywords": ["insecure sg", "public bucket", "misconfigured vpc"]
+  },
+  "CC7.3": {
+    "control": "Logging and Monitoring",
+    "keywords": ["cloudtrail disabled", "audit off"]
+  },
+  "CC8.1": {
+    "control": "Encryption and Key Management",
+    "keywords": ["unencrypted", "encryption off"]
+  }
+}

@@ -1,0 +1,38 @@
+# FastAPI + Backend
+fastapi
+uvicorn[standard]
+
+# Cloud SDKs
+boto3
+google-cloud-storage
+google-cloud-compute
+google-cloud-iam
+azure-identity
+azure-mgmt-resource
+azure-mgmt-compute
+azure-mgmt-storage
+azure-mgmt-sql
+
+# Utils
+python-dotenv
+pydantic
+requests
+
+# Analysis / Rules
+pandas
+networkx
+
+# Graph DB
+neo4j
+
+# ML
+scikit-learn
+numpy
+
+# Reporting
+reportlab
+
+# Logging
+colorlog
+matplotlib
+pyvis

@@ -1,0 +1,38 @@
+{
+  "AC-2": {
+    "control": "Account Management",
+    "keywords": ["unused iam user", "stale iam", "inactive account", "orphan iam"]
+  },
+  "AC-3": {
+    "control": "Access Enforcement",
+    "keywords": ["over-permissive", "privilege escalation", "admin access"]
+  },
+  "AC-6": {
+    "control": "Least Privilege",
+    "keywords": ["iam full access", "iam admin", "wide permission", "policy wildcard"]
+  },
+  "AU-2": {
+    "control": "Audit Events",
+    "keywords": ["cloudtrail disabled", "no audit logging"]
+  },
+  "AU-9": {
+    "control": "Protection of Audit Information",
+    "keywords": ["unencrypted cloudtrail", "audit logs public"]
+  },
+  "CM-2": {
+    "control": "Baseline Configuration",
+    "keywords": ["public sg", "misconfigured vpc"]
+  },
+  "CP-9": {
+    "control": "Backup",
+    "keywords": ["no backup", "snapshot missing", "backup disabled"]
+  },
+  "MP-4": {
+    "control": "Media Storage",
+    "keywords": ["public s3", "unencrypted s3"]
+  },
+  "SC-7": {
+    "control": "Boundary Protection",
+    "keywords": ["open security group", "0.0.0.0/0"]
+  }
+}

@@ -1,0 +1,4 @@
+id,service,resource,issue,description,severity,severity_numeric,ml_score,compliance,ml_risk_score,ml_risk_level
+FND-6df55b67,iam,cloud-audit-bot,IAM user does not have MFA enabled,IAM user does not have MFA enabled,medium,1,,"[{'framework': 'CIS_1_1', 'control': '1.1 Ensure MFA is enabled for all IAM users', 'keyword': 'mfa'}]",100.0,Critical
+FND-16ed4c7b,vpc,acl-0850dbf301a4ce317,Inbound ACL rule allows traffic from 0.0.0.0/0,Inbound ACL rule allows traffic from 0.0.0.0/0,high,1,,"[{'framework': 'A5.20', 'control': 'Network Security', 'keyword': '0.0.0.0/0'}, {'framework': 'SC-7', 'control': 'Boundary Protection', 'keyword': '0.0.0.0/0'}, {'framework': 'PCI_1_2_1', 'control': 'Restrict inbound/outbound traffic', 'keyword': '0.0.0.0/0'}]",100.0,Critical
+FND-8dc692a1,cloudtrail,,CloudTrail is disabled for the account.,CloudTrail is disabled for the account.,high,1,,[],100.0,Critical

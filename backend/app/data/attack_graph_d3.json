@@ -1,0 +1,140 @@
+{
+    "nodes": [
+        {
+            "id": "iam:cloud-audit-bot",
+            "group": "IAMUser",
+            "meta": {
+                "type": "IAMUser"
+            }
+        },
+        {
+            "id": "policy:AmazonEC2ReadOnlyAccess",
+            "group": "IAMPolicy",
+            "meta": {
+                "type": "IAMPolicy"
+            }
+        },
+        {
+            "id": "policy:AmazonRDSFullAccess",
+            "group": "IAMPolicy",
+            "meta": {
+                "type": "IAMPolicy"
+            }
+        },
+        {
+            "id": "policy:ReadOnlyAccess",
+            "group": "IAMPolicy",
+            "meta": {
+                "type": "IAMPolicy"
+            }
+        },
+        {
+            "id": "policy:IAMReadOnlyAccess",
+            "group": "IAMPolicy",
+            "meta": {
+                "type": "IAMPolicy"
+            }
+        },
+        {
+            "id": "policy:AmazonVPCReadOnlyAccess",
+            "group": "IAMPolicy",
+            "meta": {
+                "type": "IAMPolicy"
+            }
+        },
+        {
+            "id": "policy:AmazonRDSReadOnlyAccess",
+            "group": "IAMPolicy",
+            "meta": {
+                "type": "IAMPolicy"
+            }
+        },
+        {
+            "id": "policy:SecurityAudit",
+            "group": "IAMPolicy",
+            "meta": {
+                "type": "IAMPolicy"
+            }
+        },
+        {
+            "id": "policy:AmazonS3ReadOnlyAccess",
+            "group": "IAMPolicy",
+            "meta": {
+                "type": "IAMPolicy"
+            }
+        },
+        {
+            "id": "policy:AWSLambda_ReadOnlyAccess",
+            "group": "IAMPolicy",
+            "meta": {
+                "type": "IAMPolicy"
+            }
+        },
+        {
+            "id": "policy:AWSCloudTrail_ReadOnlyAccess",
+            "group": "IAMPolicy",
+            "meta": {
+                "type": "IAMPolicy"
+            }
+        },
+        {
+            "id": "acl:acl-0850dbf301a4ce317",
+            "group": "NetworkACL",
+            "meta": {
+                "type": "NetworkACL"
+            }
+        }
+    ],
+    "links": [
+        {
+            "source": "iam:cloud-audit-bot",
+            "target": "policy:AmazonEC2ReadOnlyAccess",
+            "relation": "has_policy"
+        },
+        {
+            "source": "iam:cloud-audit-bot",
+            "target": "policy:AmazonRDSFullAccess",
+            "relation": "has_policy"
+        },
+        {
+            "source": "iam:cloud-audit-bot",
+            "target": "policy:ReadOnlyAccess",
+            "relation": "has_policy"
+        },
+        {
+            "source": "iam:cloud-audit-bot",
+            "target": "policy:IAMReadOnlyAccess",
+            "relation": "has_policy"
+        },
+        {
+            "source": "iam:cloud-audit-bot",
+            "target": "policy:AmazonVPCReadOnlyAccess",
+            "relation": "has_policy"
+        },
+        {
+            "source": "iam:cloud-audit-bot",
+            "target": "policy:AmazonRDSReadOnlyAccess",
+            "relation": "has_policy"
+        },
+        {
+            "source": "iam:cloud-audit-bot",
+            "target": "policy:SecurityAudit",
+            "relation": "has_policy"
+        },
+        {
+            "source": "iam:cloud-audit-bot",
+            "target": "policy:AmazonS3ReadOnlyAccess",
+            "relation": "has_policy"
+        },
+        {
+            "source": "iam:cloud-audit-bot",
+            "target": "policy:AWSLambda_ReadOnlyAccess",
+            "relation": "has_policy"
+        },
+        {
+            "source": "iam:cloud-audit-bot",
+            "target": "policy:AWSCloudTrail_ReadOnlyAccess",
+            "relation": "has_policy"
+        }
+    ]
+}

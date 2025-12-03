@@ -1,0 +1,264 @@
+{
+    "s3": [
+        {
+            "service": "aws_s3",
+            "bucket_name": "fake-news-detector-models-ana",
+            "acl": {
+                "ResponseMetadata": {
+                    "RequestId": "29CYRJQEFDQ6QGSN",
+                    "HostId": "4+snnHyNxE9E3QwOrC+p+kUMD1KJwc2IlJRnt9raDN0FxM4XRGTgf3nqFxMRKwrIswx7pILeDEuty1ZFRxmQPikpEhZVWIGT",
+                    "HTTPStatusCode": 200,
+                    "HTTPHeaders": {
+                        "x-amz-id-2": "4+snnHyNxE9E3QwOrC+p+kUMD1KJwc2IlJRnt9raDN0FxM4XRGTgf3nqFxMRKwrIswx7pILeDEuty1ZFRxmQPikpEhZVWIGT",
+                        "x-amz-request-id": "29CYRJQEFDQ6QGSN",
+                        "date": "Thu, 20 Nov 2025 17:59:31 GMT",
+                        "content-type": "application/xml",
+                        "transfer-encoding": "chunked",
+                        "server": "AmazonS3"
+                    },
+                    "RetryAttempts": 0
+                },
+                "Owner": {
+                    "ID": "dc783b5e0e33b19c05e9ddcba008fea675fca2d4122df2c05671af0c93e61551"
+                },
+                "Grants": [
+                    {
+                        "Grantee": {
+                            "ID": "dc783b5e0e33b19c05e9ddcba008fea675fca2d4122df2c05671af0c93e61551",
+                            "Type": "CanonicalUser"
+                        },
+                        "Permission": "FULL_CONTROL"
+                    }
+                ]
+            },
+            "public_access": {
+                "ResponseMetadata": {
+                    "RequestId": "69PTGTF0WHT6YAGT",
+                    "HostId": "hc2R83P5jaR3GtSeG4KXMRvxz+E0q4LHhjVrpfl73ZZL4JSs3SlooQZrr10qT1smBWBlai80h4V/cWIdaPk8rp+/BYYzcnoT",
+                    "HTTPStatusCode": 200,
+                    "HTTPHeaders": {
+                        "x-amz-id-2": "hc2R83P5jaR3GtSeG4KXMRvxz+E0q4LHhjVrpfl73ZZL4JSs3SlooQZrr10qT1smBWBlai80h4V/cWIdaPk8rp+/BYYzcnoT",
+                        "x-amz-request-id": "69PTGTF0WHT6YAGT",
+                        "date": "Thu, 20 Nov 2025 17:59:32 GMT",
+                        "transfer-encoding": "chunked",
+                        "server": "AmazonS3"
+                    },
+                    "RetryAttempts": 0
+                },
+                "PublicAccessBlockConfiguration": {
+                    "BlockPublicAcls": true,
+                    "IgnorePublicAcls": true,
+                    "BlockPublicPolicy": true,
+                    "RestrictPublicBuckets": true
+                }
+            }
+        }
+    ],
+    "ec2": [],
+    "iam": [
+        {
+            "service": "aws_iam",
+            "username": "ana-cloud-user",
+            "attached_policies": [
+                {
+                    "PolicyName": "AmazonEC2ContainerRegistryFullAccess",
+                    "PolicyArn": "arn:aws:iam::aws:policy/AmazonEC2ContainerRegistryFullAccess"
+                },
+                {
+                    "PolicyName": "AdministratorAccess",
+                    "PolicyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+                },
+                {
+                    "PolicyName": "AmazonECS_FullAccess",
+                    "PolicyArn": "arn:aws:iam::aws:policy/AmazonECS_FullAccess"
+                },
+                {
+                    "PolicyName": "IAMUserChangePassword",
+                    "PolicyArn": "arn:aws:iam::aws:policy/IAMUserChangePassword"
+                },
+                {
+                    "PolicyName": "AmazonS3FullAccess",
+                    "PolicyArn": "arn:aws:iam::aws:policy/AmazonS3FullAccess"
+                }
+            ]
+        },
+        {
+            "service": "aws_iam",
+            "username": "cloud-audit-bot",
+            "attached_policies": [
+                {
+                    "PolicyName": "AmazonEC2ReadOnlyAccess",
+                    "PolicyArn": "arn:aws:iam::aws:policy/AmazonEC2ReadOnlyAccess"
+                },
+                {
+                    "PolicyName": "AmazonRDSFullAccess",
+                    "PolicyArn": "arn:aws:iam::aws:policy/AmazonRDSFullAccess"
+                },
+                {
+                    "PolicyName": "ReadOnlyAccess",
+                    "PolicyArn": "arn:aws:iam::aws:policy/ReadOnlyAccess"
+                },
+                {
+                    "PolicyName": "IAMReadOnlyAccess",
+                    "PolicyArn": "arn:aws:iam::aws:policy/IAMReadOnlyAccess"
+                },
+                {
+                    "PolicyName": "AmazonVPCReadOnlyAccess",
+                    "PolicyArn": "arn:aws:iam::aws:policy/AmazonVPCReadOnlyAccess"
+                },
+                {
+                    "PolicyName": "AmazonRDSReadOnlyAccess",
+                    "PolicyArn": "arn:aws:iam::aws:policy/AmazonRDSReadOnlyAccess"
+                },
+                {
+                    "PolicyName": "SecurityAudit",
+                    "PolicyArn": "arn:aws:iam::aws:policy/SecurityAudit"
+                },
+                {
+                    "PolicyName": "AmazonS3ReadOnlyAccess",
+                    "PolicyArn": "arn:aws:iam::aws:policy/AmazonS3ReadOnlyAccess"
+                },
+                {
+                    "PolicyName": "AWSLambda_ReadOnlyAccess",
+                    "PolicyArn": "arn:aws:iam::aws:policy/AWSLambda_ReadOnlyAccess"
+                },
+                {
+                    "PolicyName": "AWSCloudTrail_ReadOnlyAccess",
+                    "PolicyArn": "arn:aws:iam::aws:policy/AWSCloudTrail_ReadOnlyAccess"
+                }
+            ]
+        }
+    ],
+    "rds": [],
+    "lambda": [],
+    "vpc": {
+        "network_acls": [
+            {
+                "Associations": [
+                    {
+                        "NetworkAclAssociationId": "aclassoc-09f94ff1f43f11c5c",
+                        "NetworkAclId": "acl-0850dbf301a4ce317",
+                        "SubnetId": "subnet-01ff1741735e86ffa"
+                    },
+                    {
+                        "NetworkAclAssociationId": "aclassoc-051a3ae62087bb422",
+                        "NetworkAclId": "acl-0850dbf301a4ce317",
+                        "SubnetId": "subnet-05dbb66d153c9e513"
+                    },
+                    {
+                        "NetworkAclAssociationId": "aclassoc-09c70aec33088e0e6",
+                        "NetworkAclId": "acl-0850dbf301a4ce317",
+                        "SubnetId": "subnet-0ddd08f15a4645cc3"
+                    }
+                ],
+                "Entries": [
+                    {
+                        "CidrBlock": "0.0.0.0/0",
+                        "Egress": true,
+                        "Protocol": "-1",
+                        "RuleAction": "allow",
+                        "RuleNumber": 100
+                    },
+                    {
+                        "CidrBlock": "0.0.0.0/0",
+                        "Egress": true,
+                        "Protocol": "-1",
+                        "RuleAction": "deny",
+                        "RuleNumber": 32767
+                    },
+                    {
+                        "CidrBlock": "0.0.0.0/0",
+                        "Egress": false,
+                        "Protocol": "-1",
+                        "RuleAction": "allow",
+                        "RuleNumber": 100
+                    },
+                    {
+                        "CidrBlock": "0.0.0.0/0",
+                        "Egress": false,
+                        "Protocol": "-1",
+                        "RuleAction": "deny",
+                        "RuleNumber": 32767
+                    }
+                ],
+                "IsDefault": true,
+                "NetworkAclId": "acl-0850dbf301a4ce317",
+                "Tags": [],
+                "VpcId": "vpc-0da6077443e950948",
+                "OwnerId": "771875878556"
+            }
+        ],
+        "route_tables": [
+            {
+                "Associations": [
+                    {
+                        "Main": true,
+                        "RouteTableAssociationId": "rtbassoc-0c919d9fc9c80a16a",
+                        "RouteTableId": "rtb-02173d29c922057b5",
+                        "AssociationState": {
+                            "State": "associated"
+                        }
+                    }
+                ],
+                "PropagatingVgws": [],
+                "RouteTableId": "rtb-02173d29c922057b5",
+                "Routes": [
+                    {
+                        "DestinationCidrBlock": "172.31.0.0/16",
+                        "GatewayId": "local",
+                        "Origin": "CreateRouteTable",
+                        "State": "active"
+                    },
+                    {
+                        "DestinationCidrBlock": "0.0.0.0/0",
+                        "GatewayId": "igw-0892b2e5d49cdf76b",
+                        "Origin": "CreateRoute",
+                        "State": "active"
+                    }
+                ],
+                "Tags": [],
+                "VpcId": "vpc-0da6077443e950948",
+                "OwnerId": "771875878556"
+            }
+        ],
+        "security_groups": [
+            {
+                "GroupId": "sg-062955ca0e01a5513",
+                "IpPermissionsEgress": [
+                    {
+                        "IpProtocol": "-1",
+                        "UserIdGroupPairs": [],
+                        "IpRanges": [
+                            {
+                                "CidrIp": "0.0.0.0/0"
+                            }
+                        ],
+                        "Ipv6Ranges": [],
+                        "PrefixListIds": []
+                    }
+                ],
+                "VpcId": "vpc-0da6077443e950948",
+                "SecurityGroupArn": "arn:aws:ec2:ap-south-1:771875878556:security-group/sg-062955ca0e01a5513",
+                "OwnerId": "771875878556",
+                "GroupName": "default",
+                "Description": "default VPC security group",
+                "IpPermissions": [
+                    {
+                        "IpProtocol": "-1",
+                        "UserIdGroupPairs": [
+                            {
+                                "UserId": "771875878556",
+                                "GroupId": "sg-062955ca0e01a5513"
+                            }
+                        ],
+                        "IpRanges": [],
+                        "Ipv6Ranges": [],
+                        "PrefixListIds": []
+                    }
+                ]
+            }
+        ]
+    },
+    "eks": [],
+    "cloudtrail": []
+}

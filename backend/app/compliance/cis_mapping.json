@@ -1,0 +1,78 @@
+{
+  "CIS_1_1": {
+    "control": "1.1 Ensure MFA is enabled for all IAM users",
+    "keywords": ["mfa", "multi factor", "iam mfa", "no mfa", "mfa disabled"]
+  },
+  "CIS_1_2": {
+    "control": "1.2 Ensure no root user access keys exist",
+    "keywords": ["root access key", "root key in use", "root credentials"]
+  },
+  "CIS_1_3": {
+    "control": "1.3 Ensure IAM password policy requires at least one uppercase letter",
+    "keywords": ["password uppercase", "weak password policy"]
+  },
+  "CIS_1_4": {
+    "control": "1.4 Ensure IAM password policy requires at least one lowercase letter",
+    "keywords": ["password lowercase", "weak password policy"]
+  },
+  "CIS_1_5": {
+    "control": "1.5 Ensure IAM password policy requires symbol",
+    "keywords": ["password symbol", "password special char"]
+  },
+  "CIS_1_6": {
+    "control": "1.6 Ensure IAM password policy requires number",
+    "keywords": ["password number", "weak password"]
+  },
+  "CIS_1_7": {
+    "control": "1.7 Password policy minimum length",
+    "keywords": ["minimum password length", "password length"]
+  },
+  "CIS_1_8": {
+    "control": "1.8 Password expiration",
+    "keywords": ["password expiration", "password expiry"]
+  },
+  "CIS_1_9": {
+    "control": "1.9 Prevent password reuse",
+    "keywords": ["password reuse", "reuse password"]
+  },
+  "CIS_2_1_1": {
+    "control": "2.1.1 Ensure all S3 buckets block public access",
+    "keywords": ["public s3", "s3 open", "s3 world", "s3 public access", "acl public"]
+  },
+  "CIS_2_1_2": {
+    "control": "2.1.2 S3 versioning enabled",
+    "keywords": ["s3 versioning disabled", "s3 no versioning"]
+  },
+  "CIS_2_1_3": {
+    "control": "2.1.3 S3 server-side encryption enabled",
+    "keywords": ["s3 not encrypted", "unencrypted bucket", "s3 encryption off"]
+  },
+  "CIS_3_1": {
+    "control": "3.1 CloudTrail enabled",
+    "keywords": ["cloudtrail disabled", "cloudtrail off", "no cloudtrail"]
+  },
+  "CIS_3_2": {
+    "control": "3.2 CloudTrail logs encrypted",
+    "keywords": ["cloudtrail not encrypted", "unencrypted trail"]
+  },
+  "CIS_3_3": {
+    "control": "3.3 CloudTrail logs stored in S3 with access logging",
+    "keywords": ["cloudtrail logging disabled", "trail log off"]
+  },
+  "CIS_4_1": {
+    "control": "4.1 Ensure VPC flow logs enabled",
+    "keywords": ["no vpc flow logs", "flow logs disabled"]
+  },
+  "CIS_4_2": {
+    "control": "4.2 Ensure default security groups restrict inbound/outbound",
+    "keywords": ["default security group open", "default sg open", "open security group"]
+  },
+  "CIS_4_3": {
+    "control": "4.3 Ensure VPC subnets auto-assign public IP disabled",
+    "keywords": ["auto assign public ip", "public subnet auto assign"]
+  },
+  "CIS_4_4": {
+    "control": "4.4 Ensure route tables are not overly permissive",
+    "keywords": ["open route table", "0.0.0.0/0 route", "public route"]
+  }
+}

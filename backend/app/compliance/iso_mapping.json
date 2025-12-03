@@ -1,0 +1,22 @@
+{
+  "A5.15": {
+    "control": "Access Control",
+    "keywords": ["iam permission", "iam access", "excess privilege"]
+  },
+  "A8.12": {
+    "control": "Logging",
+    "keywords": ["cloudtrail disabled", "no logging", "audit disabled"]
+  },
+  "A5.23": {
+    "control": "Use of Cryptography",
+    "keywords": ["unencrypted", "not encrypted", "s3 encryption off"]
+  },
+  "A7.8": {
+    "control": "Backup",
+    "keywords": ["no backup", "no snapshot"]
+  },
+  "A5.20": {
+    "control": "Network Security",
+    "keywords": ["open sg", "0.0.0.0/0", "public ingress"]
+  }
+}

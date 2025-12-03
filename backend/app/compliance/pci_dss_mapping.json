@@ -1,0 +1,18 @@
+{
+  "PCI_1_2_1": {
+    "control": "Restrict inbound/outbound traffic",
+    "keywords": ["open sg", "0.0.0.0/0", "unrestricted access"]
+  },
+  "PCI_2_2_2": {
+    "control": "Secure configurations",
+    "keywords": ["default security group", "default config"]
+  },
+  "PCI_3_4": {
+    "control": "Encrypt stored data",
+    "keywords": ["unencrypted s3", "unencrypted rds"]
+  },
+  "PCI_10_2": {
+    "control": "Audit logging",
+    "keywords": ["cloudtrail disabled", "audit log disabled"]
+  }
+}
